@@ -1,0 +1,6 @@
+{
+  "name": "Pretty Woman Hair & Beauty Salon",
+  "description": "Modern website for Pretty Woman Hair & Beauty Salon in Levenshulme, Manchester. Complete with online service booking, virtual AI consultation, treatments menu, ratings and reviews, photo gallery, location map, and contact information.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
